@@ -1,0 +1,730 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model Role {
+  id   Int        @id @default(autoincrement())
+  name roles_name @unique(map: "name")
+
+  @@map("roles")
+}
+
+model User {
+  id                     Int       @id @default(autoincrement())
+  full_name              String    @db.VarChar(100)
+  email                  String    @unique(map: "email") @db.VarChar(100)
+  phone_number           String?   @db.VarChar(20)
+  password_hash          String?   @db.VarChar(255)
+  google_id              String?   @unique(map: "google_id") @db.VarChar(100)
+  facebook_id            String?   @unique(map: "facebook_id") @db.VarChar(100)
+  avatar                 String?   @db.Text
+  is_verified            Boolean?  @default(false)
+  role_id                Int
+  created_at             DateTime? @default(now()) @db.DateTime(0)
+  bank_account           String?   @db.VarChar(50)
+  bank_name              String?   @db.VarChar(100)
+  bank_provider          String?   @db.VarChar(50)
+  bank_account_holder    String?   @db.VarChar(100)
+  bank_verified          Boolean?  @default(false)
+  total_sales            Decimal   @default(0.00) @db.Decimal(10, 2)
+  wallet_balance         Decimal   @default(0.00) @db.Decimal(10, 2)
+  seller_commission_rate Decimal?  @default(10.00) @db.Decimal(5, 2)
+  shops                  Shop[]
+
+  @@index([role_id], map: "role_id")
+  @@map("users")
+}
+
+model Otp {
+  id         Int       @id @default(autoincrement())
+  user_id    Int
+  code       String    @db.VarChar(64)
+  type       otps_type
+  is_used    Boolean?  @default(false)
+  created_at DateTime? @default(now()) @db.DateTime(0)
+  expires_at DateTime  @db.DateTime(0)
+
+  @@index([code], map: "code")
+  @@index([user_id], map: "user_id")
+  @@map("otps")
+}
+
+model Shop {
+  id                 Int          @id @default(autoincrement())
+  seller_id          Int
+  name               String       @db.VarChar(100)
+  category           String?      @db.VarChar(100)
+  description        String?      @db.Text
+  logo               String?      @db.Text
+  is_active          Boolean?     @default(true)
+  created_at         DateTime?    @default(now()) @db.DateTime(0)
+  address            String?      @db.VarChar(255)
+  phone              String?      @db.VarChar(20)
+  email              String?      @db.VarChar(100)
+  opening_hours      String?      @db.Text
+  facebook_url       String?      @db.VarChar(500)
+  twitter_url        String?      @db.VarChar(500)
+  instagram_url      String?      @db.VarChar(500)
+  youtube_url        String?      @db.VarChar(500)
+  footer_description String?      @db.Text
+  latitude           Decimal?     @db.Decimal(10, 8)
+  longitude          Decimal?     @db.Decimal(11, 8)
+  is_certified       Boolean?     @default(false)
+  certified_at       DateTime?    @db.DateTime(0)
+  seller             User         @relation(fields: [seller_id], references: [id])
+  ad_campaigns       AdCampaign[]
+
+  @@index([seller_id], map: "seller_id")
+  @@map("shops")
+}
+
+model Product {
+  id               Int       @id @default(autoincrement())
+  shop_id          Int
+  name             String    @db.VarChar(100)
+  description      String?   @db.Text
+  price            Decimal   @db.Decimal(10, 2)
+  stock            Int       @default(0)
+  category         String?   @db.VarChar(100)
+  variants         Json?
+  image            String?   @db.Text
+  images           String?   @db.Text
+  created_at       DateTime? @default(now()) @db.DateTime(0)
+  promotionalPrice Decimal?  @db.Decimal(10, 2)
+
+  @@index([category], map: "category")
+  @@index([shop_id], map: "shop_id")
+  @@index([shop_id, created_at], map: "shop_id_created_at")
+  @@map("products")
+}
+
+model Cart {
+  id         Int       @id @default(autoincrement())
+  buyer_id   Int
+  created_at DateTime? @default(now()) @db.DateTime(0)
+
+  @@index([buyer_id], map: "buyer_id")
+  @@map("carts")
+}
+
+model CartItem {
+  id         Int      @id @default(autoincrement())
+  cart_id    Int
+  product_id Int
+  quantity   Int      @default(1)
+  price      Decimal? @db.Decimal(10, 2)
+
+  @@index([cart_id], map: "cart_id")
+  @@index([product_id], map: "product_id")
+  @@map("cart_items")
+}
+
+model Order {
+  id                  Int                   @id @default(autoincrement())
+  buyer_id            Int
+  shop_id             Int?
+  status              orders_status         @default(pending)
+  total               Decimal               @db.Decimal(10, 2)
+  payment_method      orders_payment_method
+  shipping_address    String?               @db.Text
+  created_at          DateTime?             @default(now()) @db.DateTime(0)
+  delivery_code       String?               @db.VarChar(10)
+  is_delivered        Boolean?              @default(false)
+  delivery_person_id  Int?
+  delivery_latitude   Decimal?              @db.Decimal(10, 8)
+  delivery_longitude  Decimal?              @db.Decimal(11, 8)
+  delivery_commission Decimal?              @default(0.00) @db.Decimal(10, 2)
+
+  @@index([buyer_id], map: "buyer_id")
+  @@index([shop_id], map: "shop_id")
+  @@index([delivery_person_id], map: "delivery_person_id")
+  @@index([status], map: "status")
+  @@map("orders")
+}
+
+model OrderItem {
+  id         Int     @id @default(autoincrement())
+  order_id   Int
+  product_id Int
+  quantity   Int
+  price      Decimal @db.Decimal(10, 2)
+
+  @@index([order_id], map: "order_id")
+  @@index([product_id], map: "product_id")
+  @@map("order_items")
+}
+
+model Delivery {
+  id                 Int               @id @default(autoincrement())
+  order_id           Int
+  delivery_person_id Int
+  status             deliveries_status @default(pending)
+  assigned_at        DateTime?         @default(now()) @db.DateTime(0)
+  picked_up_at       DateTime?         @db.DateTime(0)
+  delivered_at       DateTime?         @db.DateTime(0)
+  notes              String?           @db.Text
+  collected_products Int               @default(0)
+  is_gps_active      Boolean           @default(false)
+  progress           Decimal           @default(0.00) @db.Decimal(5, 2)
+  total_products     Int               @default(0)
+  validation_code    String?           @db.VarChar(20)
+
+  @@index([order_id], map: "order_id")
+  @@index([delivery_person_id], map: "delivery_person_id")
+  @@index([status], map: "status")
+  @@index([validation_code], map: "validation_code")
+  @@map("deliveries")
+}
+
+model DeliveryProductCollection {
+  id                       Int       @id @default(autoincrement())
+  delivery_id              Int
+  product_id               Int
+  shop_id                  Int
+  collected_at             DateTime? @db.DateTime(0)
+  collected_by             Int?
+  status                   String    @default("pending") @db.VarChar(20)
+  notes                    String?   @db.Text
+  seller_approval_required Boolean   @default(true)
+  seller_approved_at       DateTime? @db.DateTime(0)
+  seller_approved_by       Int?
+  seller_rejection_reason  String?   @db.Text
+
+  @@index([delivery_id], map: "delivery_id")
+  @@index([product_id], map: "product_id")
+  @@index([shop_id], map: "shop_id")
+  @@index([status], map: "status")
+  @@index([collected_by], map: "delivery_product_collections_collected_by_fkey")
+  @@index([seller_approved_by], map: "seller_approved_by")
+  @@map("delivery_product_collections")
+}
+
+model DeliveryTracking {
+  id                 Int      @id @default(autoincrement())
+  delivery_id        Int?
+  order_id           Int?
+  delivery_person_id Int
+  latitude           Decimal  @db.Decimal(10, 8)
+  longitude          Decimal  @db.Decimal(11, 8)
+  accuracy           Decimal? @db.Decimal(5, 2)
+  speed              Decimal? @db.Decimal(5, 2)
+  heading            Decimal? @db.Decimal(5, 2)
+  timestamp          DateTime @default(now()) @db.DateTime(0)
+
+  @@index([delivery_id], map: "delivery_id")
+  @@index([order_id], map: "order_id")
+  @@index([delivery_person_id], map: "delivery_person_id")
+  @@index([timestamp], map: "timestamp")
+  @@map("delivery_tracking")
+}
+
+model Payment {
+  id             Int      @id @default(autoincrement())
+  order_id       Int
+  amount         Decimal  @db.Decimal(10, 2)
+  payment_method String   @db.VarChar(50)
+  transaction_id String?  @db.VarChar(255)
+  status         String   @default("pending") @db.VarChar(50)
+  created_at     DateTime @default(now()) @db.DateTime(0)
+
+  @@index([order_id], map: "order_id")
+  @@map("payments")
+}
+
+model Wishlist {
+  id         Int       @id @default(autoincrement())
+  buyer_id   Int
+  product_id Int
+  created_at DateTime? @default(now()) @db.DateTime(0)
+
+  @@unique([buyer_id, product_id], map: "buyer_id")
+  @@index([product_id], map: "product_id")
+  @@map("wishlists")
+}
+
+model Review {
+  id         Int       @id @default(autoincrement())
+  buyer_id   Int
+  product_id Int
+  rating     Int
+  comment    String?   @db.Text
+  created_at DateTime? @default(now()) @db.DateTime(0)
+
+  @@unique([buyer_id, product_id], map: "buyer_id")
+  @@index([product_id], map: "product_id")
+  @@map("reviews")
+}
+
+model AdCampaign {
+  id                 Int                  @id @default(autoincrement())
+  shop_id            Int
+  title              String               @db.VarChar(200)
+  description        String?              @db.Text
+  image              String?              @db.Text
+  target_url         String               @db.VarChar(500)
+  status             ad_campaigns_status? @default(draft)
+  budget_type        ad_budget_type       @default(total)
+  total_budget       Decimal              @db.Decimal(10, 2)
+  daily_budget       Decimal?             @db.Decimal(10, 2)
+  spent_budget       Decimal              @default(0.00) @db.Decimal(10, 2)
+  payment_status     payment_status?      @default(unpaid)
+  payment_method     String?              @db.VarChar(50)
+  paid_amount        Decimal?             @db.Decimal(10, 2)
+  paid_at            DateTime?            @db.DateTime(0)
+  start_date         DateTime             @db.DateTime(0)
+  end_date           DateTime             @db.DateTime(0)
+  created_at         DateTime?            @default(now()) @db.DateTime(0)
+  updated_at         DateTime?            @updatedAt @db.DateTime(0)
+  submitted_at       DateTime?            @db.DateTime(0)
+  approved_by        Int?
+  approved_at        DateTime?            @db.DateTime(0)
+  rejection_reason   String?              @db.Text
+  last_status_change DateTime?            @db.DateTime(0)
+  notification_sent  Boolean              @default(false)
+  shop               Shop                 @relation(fields: [shop_id], references: [id])
+  ads                Ad[]
+  impressions        AdImpression[]
+  clicks             AdClick[]
+
+  @@index([shop_id], map: "shop_id")
+  @@index([status], map: "status")
+  @@index([start_date, end_date], map: "campaign_dates")
+  @@index([approved_by], map: "approved_by")
+  @@map("ad_campaigns")
+}
+
+model Ad {
+  id                  Int            @id @default(autoincrement())
+  campaign_id         Int
+  title               String         @db.VarChar(200)
+  content             String         @db.Text
+  image               String?        @db.Text
+  target_url          String         @db.VarChar(500)
+  target_age_min      Int?           @default(18)
+  target_age_max      Int?           @default(65)
+  target_regions      String?        @db.Text
+  target_categories   String?        @db.Text
+  placement           ad_placement   @default(home)
+  cost_model          ad_cost_model  @default(cpc)
+  cost_per_click      Decimal?       @default(100.00) @db.Decimal(5, 2)
+  cost_per_impression Decimal?       @default(10.00) @db.Decimal(5, 2)
+  status              ads_status?    @default(pending)
+  is_active           Boolean        @default(false)
+  created_at          DateTime?      @default(now()) @db.DateTime(0)
+  campaign            AdCampaign     @relation(fields: [campaign_id], references: [id])
+  impressions         AdImpression[]
+  clicks              AdClick[]
+
+  @@index([campaign_id], map: "campaign_id")
+  @@index([status], map: "status")
+  @@index([placement], map: "placement")
+  @@index([is_active], map: "is_active")
+  @@map("ads")
+}
+
+model AdImpression {
+  id          Int          @id @default(autoincrement())
+  campaign_id Int
+  ad_id       Int
+  user_id     Int?
+  ip_address  String       @db.VarChar(45)
+  user_agent  String?      @db.Text
+  placement   ad_placement
+  created_at  DateTime     @default(now()) @db.DateTime(0)
+  campaign    AdCampaign   @relation(fields: [campaign_id], references: [id])
+  ad          Ad           @relation(fields: [ad_id], references: [id])
+
+  @@index([campaign_id], map: "campaign_id")
+  @@index([ad_id], map: "ad_id")
+  @@index([user_id], map: "user_id")
+  @@index([created_at], map: "impression_date")
+  @@index([ip_address], map: "ip_address")
+  @@map("ad_impressions")
+}
+
+model AdClick {
+  id            Int          @id @default(autoincrement())
+  campaign_id   Int
+  ad_id         Int
+  user_id       Int?
+  ip_address    String       @db.VarChar(45)
+  user_agent    String?      @db.Text
+  placement     ad_placement
+  cost          Decimal      @db.Decimal(5, 2)
+  created_at    DateTime     @default(now()) @db.DateTime(0)
+  session_id    String?      @db.VarChar(100)
+  is_suspicious Boolean      @default(false)
+  fraud_reason  String?      @db.Text
+  campaign      AdCampaign   @relation(fields: [campaign_id], references: [id])
+  ad            Ad           @relation(fields: [ad_id], references: [id])
+
+  @@index([campaign_id], map: "campaign_id")
+  @@index([ad_id], map: "ad_id")
+  @@index([user_id], map: "user_id")
+  @@index([created_at], map: "click_date")
+  @@index([ip_address], map: "ip_address")
+  @@index([session_id], map: "session_id")
+  @@map("ad_clicks")
+}
+
+model AdminReport {
+  id          Int                       @id @default(autoincrement())
+  reported_by Int
+  target_type admin_reports_target_type
+  target_id   Int
+  order_id    Int?
+  reason      String                    @db.Text
+  status      admin_reports_status?     @default(open)
+  created_at  DateTime?                 @default(now()) @db.DateTime(0)
+
+  @@index([reported_by], map: "reported_by")
+  @@index([target_type, target_id], map: "target_type")
+  @@map("admin_reports")
+}
+
+model PlatformStats {
+  id           Int      @id @default(autoincrement())
+  date         DateTime @unique(map: "date") @db.Date
+  total_users  Int
+  total_orders Int
+  total_sales  Decimal  @db.Decimal(10, 2)
+  total_ads    Int
+
+  @@map("platform_stats")
+}
+
+model PlatformWallet {
+  id         Int      @id @default(autoincrement())
+  balance    Decimal  @default(0.00) @db.Decimal(10, 2)
+  updated_at DateTime @updatedAt @db.DateTime(0)
+
+  @@map("platform_wallet")
+}
+
+model Notification {
+  id         Int       @id @default(autoincrement())
+  user_id    Int
+  message    String    @db.Text
+  is_read    Boolean?  @default(false)
+  created_at DateTime? @default(now()) @db.DateTime(0)
+
+  @@index([user_id, is_read], map: "user_id")
+  @@map("notifications")
+}
+
+model Warning {
+  id           Int       @id @default(autoincrement())
+  user_id      Int
+  admin_id     Int
+  reason       String    @db.Text
+  dispute_id   String?   @db.VarChar(100)
+  dispute_type String?   @db.VarChar(50)
+  reported_by  String?   @db.VarChar(100)
+  created_at   DateTime? @default(now()) @db.DateTime(0)
+
+  @@index([admin_id], map: "idx_admin_id")
+  @@index([user_id], map: "idx_user_id")
+  @@map("warnings")
+}
+
+model AdminNotification {
+  id         Int       @id @default(autoincrement())
+  type       String    @db.VarChar(50)
+  title      String    @db.VarChar(255)
+  message    String    @db.Text
+  data       Json?
+  is_read    Boolean?  @default(false)
+  created_at DateTime? @default(now()) @db.DateTime(0)
+
+  @@index([type], map: "type")
+  @@index([is_read], map: "is_read")
+  @@map("admin_notifications")
+}
+
+model MtnPayment {
+  id             Int      @id @default(autoincrement())
+  reference_id   String   @unique @db.VarChar(100)
+  order_id       Int
+  phone_number   String   @db.VarChar(20)
+  amount         Decimal  @db.Decimal(10, 2)
+  currency       String   @default("EUR") @db.VarChar(10)
+  status         String   @default("pending") @db.VarChar(50)
+  transaction_id String?  @db.VarChar(100)
+  created_at     DateTime @default(now()) @db.DateTime(0)
+  updated_at     DateTime @updatedAt @db.DateTime(0)
+
+  @@index([order_id], map: "order_id")
+  @@index([reference_id], map: "reference_id")
+  @@index([status], map: "status")
+  @@map("mtn_payments")
+}
+
+model AirtelPayment {
+  id                    Int      @id @default(autoincrement())
+  transaction_id        String   @unique @db.VarChar(100)
+  airtel_transaction_id String?  @db.VarChar(100)
+  order_id              Int
+  phone_number          String   @db.VarChar(20)
+  amount                Decimal  @db.Decimal(10, 2)
+  currency              String   @default("UGX") @db.VarChar(10)
+  status                String   @default("pending") @db.VarChar(50)
+  created_at            DateTime @default(now()) @db.DateTime(0)
+  updated_at            DateTime @updatedAt @db.DateTime(0)
+
+  @@index([order_id], map: "order_id")
+  @@index([transaction_id], map: "transaction_id")
+  @@index([status], map: "status")
+  @@map("airtel_payments")
+}
+
+model MtnDisbursement {
+  id              Int      @id @default(autoincrement())
+  reference_id    String   @unique @db.VarChar(100)
+  recipient_phone String   @db.VarChar(20)
+  amount          Decimal  @db.Decimal(10, 2)
+  currency        String   @default("EUR") @db.VarChar(10)
+  description     String?  @db.Text
+  status          String   @default("pending") @db.VarChar(50)
+  transaction_id  String?  @db.VarChar(100)
+  transfer_type   String   @default("transfer") @db.VarChar(50)
+  created_at      DateTime @default(now()) @db.DateTime(0)
+  updated_at      DateTime @updatedAt @db.DateTime(0)
+
+  @@index([reference_id], map: "reference_id")
+  @@index([status], map: "status")
+  @@index([transfer_type], map: "transfer_type")
+  @@map("mtn_disbursements")
+}
+
+model Refund {
+  id                     Int      @id @default(autoincrement())
+  order_id               Int
+  amount                 Decimal  @db.Decimal(10, 2)
+  reason                 String   @db.Text
+  status                 String   @default("pending") @db.VarChar(50)
+  disbursement_reference String?  @db.VarChar(100)
+  created_at             DateTime @default(now()) @db.DateTime(0)
+  updated_at             DateTime @updatedAt @db.DateTime(0)
+
+  @@index([order_id], map: "order_id")
+  @@index([status], map: "status")
+  @@map("refunds")
+}
+
+model Commission {
+  id                     Int      @id @default(autoincrement())
+  seller_id              Int
+  amount                 Decimal  @db.Decimal(10, 2)
+  description            String   @db.Text
+  status                 String   @default("pending") @db.VarChar(50)
+  disbursement_reference String?  @db.VarChar(100)
+  created_at             DateTime @default(now()) @db.DateTime(0)
+  updated_at             DateTime @updatedAt @db.DateTime(0)
+
+  @@index([seller_id], map: "seller_id")
+  @@index([status], map: "status")
+  @@map("commissions")
+}
+
+model BuyerAddress {
+  id              Int      @id @default(autoincrement())
+  buyer_id        Int
+  full_name       String   @db.VarChar(100)
+  phone           String?  @db.VarChar(20)
+  city            String   @db.VarChar(100)
+  district        String   @db.VarChar(100)
+  street_address  String   @db.VarChar(255)
+  additional_info String?  @db.Text
+  is_default      Boolean  @default(false)
+  created_at      DateTime @default(now()) @db.DateTime(0)
+
+  @@index([buyer_id], map: "buyer_id")
+  @@index([city], map: "city")
+  @@index([is_default], map: "is_default")
+  @@map("buyer_addresses")
+}
+
+model admin_wallet {
+  id         Int       @id @default(autoincrement())
+  balance    Decimal?  @default(0.00) @db.Decimal(10, 2)
+  currency   String?   @default("XAF") @db.VarChar(10)
+  created_at DateTime? @default(now()) @db.Timestamp(0)
+  updated_at DateTime? @default(now()) @db.Timestamp(0)
+}
+
+model admin_wallet_transactions {
+  id          Int                               @id @default(autoincrement())
+  type        admin_wallet_transactions_type
+  amount      Decimal                           @db.Decimal(10, 2)
+  seller_id   Int?
+  order_id    Int?
+  description String?                           @db.Text
+  status      admin_wallet_transactions_status? @default(pending)
+  created_at  DateTime?                         @default(now()) @db.Timestamp(0)
+
+  @@index([created_at], map: "idx_created_at")
+  @@index([order_id], map: "idx_order_id")
+  @@index([seller_id], map: "idx_seller_id")
+  @@index([status], map: "idx_status")
+  @@index([type], map: "idx_type")
+}
+
+model wallet_balances {
+  id                Int       @id @default(autoincrement())
+  user_id           Int       @unique(map: "unique_user_wallet")
+  balance           Decimal?  @default(0.00) @db.Decimal(10, 2)
+  available_balance Decimal?  @default(0.00) @db.Decimal(10, 2)
+  pending_balance   Decimal?  @default(0.00) @db.Decimal(10, 2)
+  currency          String?   @default("XAF") @db.VarChar(10)
+  created_at        DateTime? @default(now()) @db.Timestamp(0)
+  updated_at        DateTime? @default(now()) @db.Timestamp(0)
+
+  @@index([user_id], map: "idx_user_id")
+}
+
+model wallet_transactions {
+  id               Int                                  @id @default(autoincrement())
+  user_id          Int
+  transaction_type wallet_transactions_transaction_type
+  amount           Decimal                              @db.Decimal(10, 2)
+  balance_after    Decimal                              @db.Decimal(10, 2)
+  description      String?                              @db.Text
+  reference_id     String?                              @db.VarChar(100)
+  status           wallet_transactions_status?          @default(pending)
+  payment_method   String?                              @db.VarChar(50)
+  metadata         Json?
+  created_at       DateTime?                            @default(now()) @db.Timestamp(0)
+
+  @@index([created_at], map: "idx_created_at")
+  @@index([reference_id], map: "idx_reference_id")
+  @@index([status], map: "idx_status")
+  @@index([transaction_type], map: "idx_transaction_type")
+  @@index([user_id], map: "idx_user_id")
+}
+
+enum roles_name {
+  buyer
+  seller
+  superadmin
+  delivery
+}
+
+enum admin_reports_target_type {
+  user
+  shop
+  product
+}
+
+enum orders_status {
+  pending
+  paid
+  shipped
+  delivered
+  cancelled
+  awaiting_seller_approval
+}
+
+enum otps_type {
+  registration
+  login
+  recovery
+}
+
+enum admin_reports_status {
+  open
+  closed
+}
+
+enum orders_payment_method {
+  mobile_money
+  cash_on_delivery
+}
+
+enum ads_status {
+  pending
+  approved
+  rejected
+  active
+  paused
+  completed
+  expired
+}
+
+enum ad_campaigns_status {
+  draft
+  pending
+  approved
+  active
+  paused
+  completed
+  expired
+  cancelled
+  rejected
+}
+
+enum payment_status {
+  unpaid
+  paid
+  refunded
+}
+
+enum ad_budget_type {
+  total
+  daily
+}
+
+enum ad_placement {
+  home
+  sidebar
+  product_page
+  search_results
+  category_page
+}
+
+enum ad_cost_model {
+  cpc
+  cpm
+  cpa
+}
+
+enum admin_wallet_transactions_type {
+  commission_livraison
+  revenu_pub
+  paiement_vendeur
+}
+
+enum wallet_transactions_transaction_type {
+  credit
+  debit
+  withdrawal
+  commission
+  refund
+}
+
+enum deliveries_status {
+  pending
+  en_attente
+  collecte_en_cours
+  en_route
+  livr_                          @map("livré")
+  chou_                          @map("échoué")
+  en_attente_approbation_vendeur
+}
+
+enum admin_wallet_transactions_status {
+  pending
+  success
+  failed
+}
+
+enum wallet_transactions_status {
+  pending
+  completed
+  failed
+  cancelled
+}

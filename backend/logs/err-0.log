@@ -1,0 +1,1872 @@
+2025-09-17T18:31:52: Error: listen EADDRINUSE: address already in use :::4000
+2025-09-17T18:31:52:     at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+2025-09-17T18:31:52:     at listenInCluster (node:net:1997:12)
+2025-09-17T18:31:52:     at Server.listen (node:net:2102:7)
+2025-09-17T18:31:52:     at Function.listen (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\node_modules\express\lib\application.js:635:24)
+2025-09-17T18:31:52:     at Object.<anonymous> (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\server.js:293:5)
+2025-09-17T18:31:52:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-17T18:31:52:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-17T18:31:52:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-17T18:31:52:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-17T18:31:52:     at Object.<anonymous> (C:\Users\Hp\AppData\Local\npm-cache\_npx\5f7878ce38f1eb13\node_modules\pm2\lib\ProcessContainerFork.js:33:23) {
+2025-09-17T18:31:52:   code: 'EADDRINUSE',
+2025-09-17T18:31:52:   errno: -4091,
+2025-09-17T18:31:52:   syscall: 'listen',
+2025-09-17T18:31:52:   address: '::',
+2025-09-17T18:31:52:   port: 4000
+2025-09-17T18:31:52: }
+2025-09-17T18:31:57: Error: listen EADDRINUSE: address already in use :::4000
+2025-09-17T18:31:57:     at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+2025-09-17T18:31:57:     at listenInCluster (node:net:1997:12)
+2025-09-17T18:31:57:     at Server.listen (node:net:2102:7)
+2025-09-17T18:31:57:     at Function.listen (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\node_modules\express\lib\application.js:635:24)
+2025-09-17T18:31:57:     at Object.<anonymous> (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\server.js:293:5)
+2025-09-17T18:31:57:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-17T18:31:57:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-17T18:31:57:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-17T18:31:57:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-17T18:31:57:     at Object.<anonymous> (C:\Users\Hp\AppData\Local\npm-cache\_npx\5f7878ce38f1eb13\node_modules\pm2\lib\ProcessContainerFork.js:33:23) {
+2025-09-17T18:31:57:   code: 'EADDRINUSE',
+2025-09-17T18:31:57:   errno: -4091,
+2025-09-17T18:31:57:   syscall: 'listen',
+2025-09-17T18:31:57:   address: '::',
+2025-09-17T18:31:57:   port: 4000
+2025-09-17T18:31:57: }
+2025-09-17T18:32:03: Error: listen EADDRINUSE: address already in use :::4000
+2025-09-17T18:32:03:     at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+2025-09-17T18:32:03:     at listenInCluster (node:net:1997:12)
+2025-09-17T18:32:03:     at Server.listen (node:net:2102:7)
+2025-09-17T18:32:03:     at Function.listen (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\node_modules\express\lib\application.js:635:24)
+2025-09-17T18:32:03:     at Object.<anonymous> (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\server.js:293:5)
+2025-09-17T18:32:03:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-17T18:32:03:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-17T18:32:03:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-17T18:32:03:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-17T18:32:03:     at Object.<anonymous> (C:\Users\Hp\AppData\Local\npm-cache\_npx\5f7878ce38f1eb13\node_modules\pm2\lib\ProcessContainerFork.js:33:23) {
+2025-09-17T18:32:03:   code: 'EADDRINUSE',
+2025-09-17T18:32:03:   errno: -4091,
+2025-09-17T18:32:03:   syscall: 'listen',
+2025-09-17T18:32:03:   address: '::',
+2025-09-17T18:32:03:   port: 4000
+2025-09-17T18:32:03: }
+2025-09-17T18:32:08: Error: listen EADDRINUSE: address already in use :::4000
+2025-09-17T18:32:08:     at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+2025-09-17T18:32:08:     at listenInCluster (node:net:1997:12)
+2025-09-17T18:32:08:     at Server.listen (node:net:2102:7)
+2025-09-17T18:32:08:     at Function.listen (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\node_modules\express\lib\application.js:635:24)
+2025-09-17T18:32:08:     at Object.<anonymous> (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\server.js:293:5)
+2025-09-17T18:32:08:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-17T18:32:08:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-17T18:32:08:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-17T18:32:08:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-17T18:32:08:     at Object.<anonymous> (C:\Users\Hp\AppData\Local\npm-cache\_npx\5f7878ce38f1eb13\node_modules\pm2\lib\ProcessContainerFork.js:33:23) {
+2025-09-17T18:32:08:   code: 'EADDRINUSE',
+2025-09-17T18:32:08:   errno: -4091,
+2025-09-17T18:32:08:   syscall: 'listen',
+2025-09-17T18:32:08:   address: '::',
+2025-09-17T18:32:08:   port: 4000
+2025-09-17T18:32:08: }
+2025-09-17T18:32:14: Error: listen EADDRINUSE: address already in use :::4000
+2025-09-17T18:32:14:     at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+2025-09-17T18:32:14:     at listenInCluster (node:net:1997:12)
+2025-09-17T18:32:14:     at Server.listen (node:net:2102:7)
+2025-09-17T18:32:14:     at Function.listen (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\node_modules\express\lib\application.js:635:24)
+2025-09-17T18:32:14:     at Object.<anonymous> (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\server.js:293:5)
+2025-09-17T18:32:14:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-17T18:32:14:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-17T18:32:14:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-17T18:32:14:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-17T18:32:14:     at Object.<anonymous> (C:\Users\Hp\AppData\Local\npm-cache\_npx\5f7878ce38f1eb13\node_modules\pm2\lib\ProcessContainerFork.js:33:23) {
+2025-09-17T18:32:14:   code: 'EADDRINUSE',
+2025-09-17T18:32:14:   errno: -4091,
+2025-09-17T18:32:14:   syscall: 'listen',
+2025-09-17T18:32:14:   address: '::',
+2025-09-17T18:32:14:   port: 4000
+2025-09-17T18:32:14: }
+2025-09-17T18:32:19: Error: listen EADDRINUSE: address already in use :::4000
+2025-09-17T18:32:19:     at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+2025-09-17T18:32:19:     at listenInCluster (node:net:1997:12)
+2025-09-17T18:32:19:     at Server.listen (node:net:2102:7)
+2025-09-17T18:32:19:     at Function.listen (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\node_modules\express\lib\application.js:635:24)
+2025-09-17T18:32:19:     at Object.<anonymous> (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\server.js:293:5)
+2025-09-17T18:32:19:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-17T18:32:19:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-17T18:32:19:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-17T18:32:19:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-17T18:32:19:     at Object.<anonymous> (C:\Users\Hp\AppData\Local\npm-cache\_npx\5f7878ce38f1eb13\node_modules\pm2\lib\ProcessContainerFork.js:33:23) {
+2025-09-17T18:32:19:   code: 'EADDRINUSE',
+2025-09-17T18:32:19:   errno: -4091,
+2025-09-17T18:32:19:   syscall: 'listen',
+2025-09-17T18:32:19:   address: '::',
+2025-09-17T18:32:19:   port: 4000
+2025-09-17T18:32:19: }
+2025-09-17T18:32:25: Error: listen EADDRINUSE: address already in use :::4000
+2025-09-17T18:32:25:     at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+2025-09-17T18:32:25:     at listenInCluster (node:net:1997:12)
+2025-09-17T18:32:25:     at Server.listen (node:net:2102:7)
+2025-09-17T18:32:25:     at Function.listen (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\node_modules\express\lib\application.js:635:24)
+2025-09-17T18:32:25:     at Object.<anonymous> (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\server.js:293:5)
+2025-09-17T18:32:25:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-17T18:32:25:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-17T18:32:25:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-17T18:32:25:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-17T18:32:25:     at Object.<anonymous> (C:\Users\Hp\AppData\Local\npm-cache\_npx\5f7878ce38f1eb13\node_modules\pm2\lib\ProcessContainerFork.js:33:23) {
+2025-09-17T18:32:25:   code: 'EADDRINUSE',
+2025-09-17T18:32:25:   errno: -4091,
+2025-09-17T18:32:25:   syscall: 'listen',
+2025-09-17T18:32:25:   address: '::',
+2025-09-17T18:32:25:   port: 4000
+2025-09-17T18:32:25: }
+2025-09-17T18:32:30: Error: listen EADDRINUSE: address already in use :::4000
+2025-09-17T18:32:30:     at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+2025-09-17T18:32:30:     at listenInCluster (node:net:1997:12)
+2025-09-17T18:32:30:     at Server.listen (node:net:2102:7)
+2025-09-17T18:32:30:     at Function.listen (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\node_modules\express\lib\application.js:635:24)
+2025-09-17T18:32:30:     at Object.<anonymous> (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\server.js:293:5)
+2025-09-17T18:32:30:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-17T18:32:30:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-17T18:32:30:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-17T18:32:30:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-17T18:32:30:     at Object.<anonymous> (C:\Users\Hp\AppData\Local\npm-cache\_npx\5f7878ce38f1eb13\node_modules\pm2\lib\ProcessContainerFork.js:33:23) {
+2025-09-17T18:32:30:   code: 'EADDRINUSE',
+2025-09-17T18:32:30:   errno: -4091,
+2025-09-17T18:32:30:   syscall: 'listen',
+2025-09-17T18:32:30:   address: '::',
+2025-09-17T18:32:30:   port: 4000
+2025-09-17T18:32:30: }
+2025-09-17T18:32:36: Error: listen EADDRINUSE: address already in use :::4000
+2025-09-17T18:32:36:     at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+2025-09-17T18:32:36:     at listenInCluster (node:net:1997:12)
+2025-09-17T18:32:36:     at Server.listen (node:net:2102:7)
+2025-09-17T18:32:36:     at Function.listen (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\node_modules\express\lib\application.js:635:24)
+2025-09-17T18:32:36:     at Object.<anonymous> (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\server.js:293:5)
+2025-09-17T18:32:36:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-17T18:32:36:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-17T18:32:36:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-17T18:32:36:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-17T18:32:36:     at Object.<anonymous> (C:\Users\Hp\AppData\Local\npm-cache\_npx\5f7878ce38f1eb13\node_modules\pm2\lib\ProcessContainerFork.js:33:23) {
+2025-09-17T18:32:36:   code: 'EADDRINUSE',
+2025-09-17T18:32:36:   errno: -4091,
+2025-09-17T18:32:36:   syscall: 'listen',
+2025-09-17T18:32:36:   address: '::',
+2025-09-17T18:32:36:   port: 4000
+2025-09-17T18:32:36: }
+2025-09-17T18:32:41: Error: listen EADDRINUSE: address already in use :::4000
+2025-09-17T18:32:41:     at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+2025-09-17T18:32:41:     at listenInCluster (node:net:1997:12)
+2025-09-17T18:32:41:     at Server.listen (node:net:2102:7)
+2025-09-17T18:32:41:     at Function.listen (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\node_modules\express\lib\application.js:635:24)
+2025-09-17T18:32:41:     at Object.<anonymous> (c:\Users\Hp\Desktop\base de donnee\sombago_100925_googlelogin_fblogin\backend\server.js:293:5)
+2025-09-17T18:32:41:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-17T18:32:41:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-17T18:32:41:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-17T18:32:41:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-17T18:32:41:     at Object.<anonymous> (C:\Users\Hp\AppData\Local\npm-cache\_npx\5f7878ce38f1eb13\node_modules\pm2\lib\ProcessContainerFork.js:33:23) {
+2025-09-17T18:32:41:   code: 'EADDRINUSE',
+2025-09-17T18:32:41:   errno: -4091,
+2025-09-17T18:32:41:   syscall: 'listen',
+2025-09-17T18:32:41:   address: '::',
+2025-09-17T18:32:41:   port: 4000
+2025-09-17T18:32:41: }
+2025-09-30T15:01:40: Error: Cannot find module 'express'
+2025-09-30T15:01:40: Require stack:
+2025-09-30T15:01:40: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:01:40:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:01:40:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:01:40:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:01:40:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:01:40:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:01:40:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:01:40:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:01:40:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:01:40:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:01:40:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:01:40:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:01:40:   requireStack: [
+2025-09-30T15:01:40:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:01:40:   ]
+2025-09-30T15:01:40: }
+2025-09-30T15:01:44: Error: Cannot find module 'express'
+2025-09-30T15:01:44: Require stack:
+2025-09-30T15:01:44: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:01:44:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:01:44:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:01:44:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:01:44:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:01:44:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:01:44:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:01:44:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:01:44:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:01:44:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:01:44:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:01:44:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:01:44:   requireStack: [
+2025-09-30T15:01:44:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:01:44:   ]
+2025-09-30T15:01:44: }
+2025-09-30T15:01:48: Error: Cannot find module 'express'
+2025-09-30T15:01:48: Require stack:
+2025-09-30T15:01:48: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:01:48:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:01:48:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:01:48:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:01:48:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:01:48:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:01:48:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:01:48:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:01:48:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:01:48:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:01:48:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:01:48:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:01:48:   requireStack: [
+2025-09-30T15:01:48:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:01:48:   ]
+2025-09-30T15:01:48: }
+2025-09-30T15:01:53: Error: Cannot find module 'express'
+2025-09-30T15:01:53: Require stack:
+2025-09-30T15:01:53: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:01:53:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:01:53:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:01:53:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:01:53:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:01:53:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:01:53:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:01:53:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:01:53:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:01:53:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:01:53:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:01:53:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:01:53:   requireStack: [
+2025-09-30T15:01:53:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:01:53:   ]
+2025-09-30T15:01:53: }
+2025-09-30T15:01:57: Error: Cannot find module 'express'
+2025-09-30T15:01:57: Require stack:
+2025-09-30T15:01:57: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:01:57:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:01:57:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:01:57:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:01:57:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:01:57:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:01:57:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:01:57:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:01:57:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:01:57:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:01:57:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:01:57:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:01:57:   requireStack: [
+2025-09-30T15:01:57:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:01:57:   ]
+2025-09-30T15:01:57: }
+2025-09-30T15:02:01: Error: Cannot find module 'express'
+2025-09-30T15:02:01: Require stack:
+2025-09-30T15:02:01: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:02:01:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:02:01:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:02:01:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:02:01:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:02:01:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:02:01:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:02:01:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:02:01:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:02:01:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:02:01:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:02:01:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:02:01:   requireStack: [
+2025-09-30T15:02:01:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:02:01:   ]
+2025-09-30T15:02:01: }
+2025-09-30T15:02:05: Error: Cannot find module 'express'
+2025-09-30T15:02:05: Require stack:
+2025-09-30T15:02:05: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:02:05:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:02:05:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:02:05:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:02:05:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:02:05:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:02:05:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:02:05:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:02:05:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:02:05:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:02:05:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:02:05:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:02:05:   requireStack: [
+2025-09-30T15:02:05:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:02:05:   ]
+2025-09-30T15:02:05: }
+2025-09-30T15:02:10: Error: Cannot find module 'express'
+2025-09-30T15:02:10: Require stack:
+2025-09-30T15:02:10: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:02:10:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:02:10:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:02:10:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:02:10:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:02:10:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:02:10:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:02:10:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:02:10:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:02:10:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:02:10:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:02:10:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:02:10:   requireStack: [
+2025-09-30T15:02:10:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:02:10:   ]
+2025-09-30T15:02:10: }
+2025-09-30T15:02:14: Error: Cannot find module 'express'
+2025-09-30T15:02:14: Require stack:
+2025-09-30T15:02:14: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:02:14:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:02:14:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:02:14:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:02:14:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:02:14:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:02:14:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:02:14:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:02:14:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:02:14:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:02:14:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:02:14:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:02:14:   requireStack: [
+2025-09-30T15:02:14:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:02:14:   ]
+2025-09-30T15:02:14: }
+2025-09-30T15:02:18: Error: Cannot find module 'express'
+2025-09-30T15:02:18: Require stack:
+2025-09-30T15:02:18: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:02:18:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:02:18:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:02:18:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:02:18:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:02:18:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:02:18:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:02:18:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:02:18:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:02:18:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:02:18:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:02:18:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:02:18:   requireStack: [
+2025-09-30T15:02:18:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:02:18:   ]
+2025-09-30T15:02:18: }
+2025-09-30T15:02:22: Error: Cannot find module 'express'
+2025-09-30T15:02:22: Require stack:
+2025-09-30T15:02:22: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:02:22:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:02:22:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:02:22:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:02:22:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:02:22:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:02:22:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:02:22:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:02:22:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:02:22:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:02:22:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:02:22:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:02:22:   requireStack: [
+2025-09-30T15:02:22:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:02:22:   ]
+2025-09-30T15:02:22: }
+2025-09-30T15:02:26: Error: Cannot find module 'express'
+2025-09-30T15:02:26: Require stack:
+2025-09-30T15:02:26: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:02:26:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:02:26:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:02:26:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:02:26:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:02:26:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:02:26:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:02:26:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:02:26:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:02:26:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:02:26:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:02:26:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:02:26:   requireStack: [
+2025-09-30T15:02:26:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:02:26:   ]
+2025-09-30T15:02:26: }
+2025-09-30T15:02:30: Error: Cannot find module 'express'
+2025-09-30T15:02:30: Require stack:
+2025-09-30T15:02:30: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:02:30:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:02:30:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:02:30:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:02:30:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:02:30:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:02:30:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:02:30:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:02:30:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:02:30:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:02:30:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:02:30:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:02:30:   requireStack: [
+2025-09-30T15:02:30:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:02:30:   ]
+2025-09-30T15:02:30: }
+2025-09-30T15:02:35: Error: Cannot find module 'express'
+2025-09-30T15:02:35: Require stack:
+2025-09-30T15:02:35: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:02:35:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:02:35:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:02:35:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:02:35:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:02:35:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:02:35:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:02:35:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:02:35:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:02:35:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:02:35:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:02:35:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:02:35:   requireStack: [
+2025-09-30T15:02:35:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:02:35:   ]
+2025-09-30T15:02:35: }
+2025-09-30T15:02:39: Error: Cannot find module 'express'
+2025-09-30T15:02:39: Require stack:
+2025-09-30T15:02:39: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:02:39:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:02:39:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:02:39:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:02:39:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:02:39:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:02:39:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:02:39:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:02:39:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:02:39:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:02:39:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:02:39:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:02:39:   requireStack: [
+2025-09-30T15:02:39:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:02:39:   ]
+2025-09-30T15:02:39: }
+2025-09-30T15:02:43: Error: Cannot find module 'express'
+2025-09-30T15:02:43: Require stack:
+2025-09-30T15:02:43: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:02:43:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:02:43:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:02:43:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:02:43:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:02:43:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:02:43:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:02:43:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:02:43:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:02:43:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:02:43:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:02:43:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:02:43:   requireStack: [
+2025-09-30T15:02:43:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:02:43:   ]
+2025-09-30T15:02:43: }
+2025-09-30T15:02:47: Error: Cannot find module 'express'
+2025-09-30T15:02:47: Require stack:
+2025-09-30T15:02:47: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:02:47:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:02:47:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:02:47:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:02:47:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:02:47:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:02:47:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:02:47:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:02:47:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:02:47:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:02:47:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:02:47:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:02:47:   requireStack: [
+2025-09-30T15:02:47:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:02:47:   ]
+2025-09-30T15:02:47: }
+2025-09-30T15:02:51: Error: Cannot find module 'express'
+2025-09-30T15:02:51: Require stack:
+2025-09-30T15:02:51: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:02:51:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:02:51:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:02:51:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:02:51:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:02:51:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:02:51:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:02:51:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:02:51:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:02:51:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:02:51:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:02:51:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:02:51:   requireStack: [
+2025-09-30T15:02:51:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:02:51:   ]
+2025-09-30T15:02:51: }
+2025-09-30T15:02:55: Error: Cannot find module 'express'
+2025-09-30T15:02:55: Require stack:
+2025-09-30T15:02:55: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:02:55:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:02:55:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:02:55:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:02:55:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:02:55:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:02:55:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:02:55:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:02:55:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:02:55:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:02:55:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:02:55:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:02:55:   requireStack: [
+2025-09-30T15:02:55:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:02:55:   ]
+2025-09-30T15:02:55: }
+2025-09-30T15:03:00: Error: Cannot find module 'express'
+2025-09-30T15:03:00: Require stack:
+2025-09-30T15:03:00: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:03:00:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:03:00:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:03:00:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:03:00:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:03:00:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:03:00:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:03:00:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:03:00:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:03:00:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:03:00:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:03:00:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:03:00:   requireStack: [
+2025-09-30T15:03:00:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:03:00:   ]
+2025-09-30T15:03:00: }
+2025-09-30T15:03:04: Error: Cannot find module 'express'
+2025-09-30T15:03:04: Require stack:
+2025-09-30T15:03:04: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:03:04:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:03:04:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:03:04:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:03:04:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:03:04:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:03:04:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:03:04:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:03:04:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:03:04:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:03:04:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:03:04:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:03:04:   requireStack: [
+2025-09-30T15:03:04:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:03:04:   ]
+2025-09-30T15:03:04: }
+2025-09-30T15:03:08: Error: Cannot find module 'express'
+2025-09-30T15:03:08: Require stack:
+2025-09-30T15:03:08: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:03:08:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:03:08:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:03:08:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:03:08:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:03:08:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:03:08:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:03:08:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:03:08:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:03:08:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:03:08:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:03:08:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:03:08:   requireStack: [
+2025-09-30T15:03:08:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:03:08:   ]
+2025-09-30T15:03:08: }
+2025-09-30T15:03:12: Error: Cannot find module 'express'
+2025-09-30T15:03:12: Require stack:
+2025-09-30T15:03:12: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:03:12:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:03:12:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:03:12:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:03:12:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:03:12:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:03:12:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:03:12:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:03:12:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:03:12:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:03:12:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:03:12:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:03:12:   requireStack: [
+2025-09-30T15:03:12:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:03:12:   ]
+2025-09-30T15:03:12: }
+2025-09-30T15:03:16: Error: Cannot find module 'express'
+2025-09-30T15:03:16: Require stack:
+2025-09-30T15:03:16: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:03:16:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:03:16:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:03:16:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:03:16:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:03:16:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:03:16:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:03:16:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:03:16:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:03:16:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:03:16:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:03:16:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:03:16:   requireStack: [
+2025-09-30T15:03:16:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:03:16:   ]
+2025-09-30T15:03:16: }
+2025-09-30T15:03:21: Error: Cannot find module 'express'
+2025-09-30T15:03:21: Require stack:
+2025-09-30T15:03:21: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:03:21:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:03:21:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:03:21:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:03:21:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:03:21:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:03:21:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:03:21:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:03:21:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:03:21:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:03:21:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:03:21:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:03:21:   requireStack: [
+2025-09-30T15:03:21:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:03:21:   ]
+2025-09-30T15:03:21: }
+2025-09-30T15:03:25: Error: Cannot find module 'express'
+2025-09-30T15:03:25: Require stack:
+2025-09-30T15:03:25: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:03:25:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:03:25:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:03:25:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:03:25:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:03:25:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:03:25:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:03:25:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:03:25:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:03:25:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:03:25:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:03:25:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:03:25:   requireStack: [
+2025-09-30T15:03:25:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:03:25:   ]
+2025-09-30T15:03:25: }
+2025-09-30T15:03:29: Error: Cannot find module 'express'
+2025-09-30T15:03:29: Require stack:
+2025-09-30T15:03:29: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:03:29:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:03:29:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:03:29:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:03:29:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:03:29:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:03:29:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:03:29:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:03:29:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:03:29:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:03:29:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:03:29:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:03:29:   requireStack: [
+2025-09-30T15:03:29:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:03:29:   ]
+2025-09-30T15:03:29: }
+2025-09-30T15:03:33: Error: Cannot find module 'express'
+2025-09-30T15:03:33: Require stack:
+2025-09-30T15:03:33: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:03:33:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:03:33:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:03:33:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:03:33:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:03:33:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:03:33:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:03:33:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:03:33:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:03:33:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:03:33:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:03:33:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:03:33:   requireStack: [
+2025-09-30T15:03:33:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:03:33:   ]
+2025-09-30T15:03:33: }
+2025-09-30T15:03:37: Error: Cannot find module 'express'
+2025-09-30T15:03:37: Require stack:
+2025-09-30T15:03:37: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:03:37:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:03:37:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:03:37:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:03:37:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:03:37:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:03:37:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:03:37:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:03:37:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:03:37:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:03:37:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:03:37:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:03:37:   requireStack: [
+2025-09-30T15:03:37:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:03:37:   ]
+2025-09-30T15:03:37: }
+2025-09-30T15:03:42: Error: Cannot find module 'express'
+2025-09-30T15:03:42: Require stack:
+2025-09-30T15:03:42: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:03:42:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:03:42:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:03:42:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:03:42:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:03:42:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:03:42:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:03:42:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:03:42:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:03:42:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:03:42:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:03:42:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:03:42:   requireStack: [
+2025-09-30T15:03:42:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:03:42:   ]
+2025-09-30T15:03:42: }
+2025-09-30T15:03:46: Error: Cannot find module 'express'
+2025-09-30T15:03:46: Require stack:
+2025-09-30T15:03:46: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:03:46:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:03:46:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:03:46:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:03:46:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:03:46:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:03:46:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:03:46:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:03:46:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:03:46:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:03:46:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:03:46:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:03:46:   requireStack: [
+2025-09-30T15:03:46:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:03:46:   ]
+2025-09-30T15:03:46: }
+2025-09-30T15:03:50: Error: Cannot find module 'express'
+2025-09-30T15:03:50: Require stack:
+2025-09-30T15:03:50: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:03:50:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:03:50:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:03:50:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:03:50:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:03:50:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:03:50:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:03:50:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:03:50:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:03:50:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:03:50:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:03:50:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:03:50:   requireStack: [
+2025-09-30T15:03:50:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:03:50:   ]
+2025-09-30T15:03:50: }
+2025-09-30T15:03:54: Error: Cannot find module 'express'
+2025-09-30T15:03:54: Require stack:
+2025-09-30T15:03:54: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:03:54:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:03:54:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:03:54:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:03:54:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:03:54:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:03:54:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:03:54:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:03:54:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:03:54:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:03:54:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:03:54:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:03:54:   requireStack: [
+2025-09-30T15:03:54:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:03:54:   ]
+2025-09-30T15:03:54: }
+2025-09-30T15:03:59: Error: Cannot find module 'express'
+2025-09-30T15:03:59: Require stack:
+2025-09-30T15:03:59: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:03:59:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:03:59:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:03:59:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:03:59:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:03:59:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:03:59:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:03:59:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:03:59:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:03:59:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:03:59:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:03:59:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:03:59:   requireStack: [
+2025-09-30T15:03:59:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:03:59:   ]
+2025-09-30T15:03:59: }
+2025-09-30T15:04:03: Error: Cannot find module 'express'
+2025-09-30T15:04:03: Require stack:
+2025-09-30T15:04:03: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:04:03:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:04:03:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:04:03:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:04:03:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:04:03:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:04:03:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:04:03:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:04:03:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:04:03:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:04:03:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:04:03:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:04:03:   requireStack: [
+2025-09-30T15:04:03:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:04:03:   ]
+2025-09-30T15:04:03: }
+2025-09-30T15:04:07: Error: Cannot find module 'express'
+2025-09-30T15:04:07: Require stack:
+2025-09-30T15:04:07: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:04:07:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:04:07:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:04:07:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:04:07:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:04:07:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:04:07:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:04:07:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:04:07:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:04:07:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:04:07:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:04:07:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:04:07:   requireStack: [
+2025-09-30T15:04:07:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:04:07:   ]
+2025-09-30T15:04:07: }
+2025-09-30T15:04:12: Error: Cannot find module 'express'
+2025-09-30T15:04:12: Require stack:
+2025-09-30T15:04:12: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:04:12:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:04:12:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:04:12:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:04:12:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:04:12:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:04:12:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:04:12:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:04:12:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:04:12:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:04:12:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:04:12:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:04:12:   requireStack: [
+2025-09-30T15:04:12:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:04:12:   ]
+2025-09-30T15:04:12: }
+2025-09-30T15:04:16: Error: Cannot find module 'express'
+2025-09-30T15:04:16: Require stack:
+2025-09-30T15:04:16: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:04:16:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:04:16:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:04:16:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:04:16:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:04:16:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:04:16:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:04:16:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:04:16:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:04:16:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:04:16:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:04:16:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:04:16:   requireStack: [
+2025-09-30T15:04:16:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:04:16:   ]
+2025-09-30T15:04:16: }
+2025-09-30T15:04:20: Error: Cannot find module 'express'
+2025-09-30T15:04:20: Require stack:
+2025-09-30T15:04:20: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:04:20:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:04:20:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:04:20:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:04:20:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:04:20:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:04:20:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:04:20:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:04:20:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:04:20:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:04:20:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:04:20:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:04:20:   requireStack: [
+2025-09-30T15:04:20:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:04:20:   ]
+2025-09-30T15:04:20: }
+2025-09-30T15:04:24: Error: Cannot find module 'express'
+2025-09-30T15:04:24: Require stack:
+2025-09-30T15:04:24: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:04:24:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:04:24:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:04:24:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:04:24:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:04:24:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:04:24:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:04:24:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:04:24:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:04:24:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:04:24:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:04:24:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:04:24:   requireStack: [
+2025-09-30T15:04:24:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:04:24:   ]
+2025-09-30T15:04:24: }
+2025-09-30T15:04:29: Error: Cannot find module 'express'
+2025-09-30T15:04:29: Require stack:
+2025-09-30T15:04:29: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:04:29:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:04:29:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:04:29:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:04:29:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:04:29:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:04:29:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:04:29:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:04:29:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:04:29:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:04:29:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:04:29:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:04:29:   requireStack: [
+2025-09-30T15:04:29:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:04:29:   ]
+2025-09-30T15:04:29: }
+2025-09-30T15:04:33: Error: Cannot find module 'express'
+2025-09-30T15:04:33: Require stack:
+2025-09-30T15:04:33: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:04:33:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:04:33:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:04:33:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:04:33:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:04:33:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:04:33:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:04:33:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:04:33:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:04:33:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:04:33:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:04:33:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:04:33:   requireStack: [
+2025-09-30T15:04:33:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:04:33:   ]
+2025-09-30T15:04:33: }
+2025-09-30T15:04:37: Error: Cannot find module 'express'
+2025-09-30T15:04:37: Require stack:
+2025-09-30T15:04:37: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:04:37:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:04:37:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:04:37:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:04:37:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:04:37:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:04:37:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:04:37:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:04:37:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:04:37:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:04:37:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:04:37:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:04:37:   requireStack: [
+2025-09-30T15:04:37:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:04:37:   ]
+2025-09-30T15:04:37: }
+2025-09-30T15:04:41: Error: Cannot find module 'express'
+2025-09-30T15:04:41: Require stack:
+2025-09-30T15:04:41: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:04:41:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:04:41:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:04:41:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:04:41:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:04:41:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:04:41:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:04:41:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:04:41:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:04:41:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:04:41:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:04:41:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:04:41:   requireStack: [
+2025-09-30T15:04:41:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:04:41:   ]
+2025-09-30T15:04:41: }
+2025-09-30T15:04:45: Error: Cannot find module 'express'
+2025-09-30T15:04:45: Require stack:
+2025-09-30T15:04:45: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:04:45:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:04:45:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:04:45:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:04:45:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:04:45:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:04:45:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:04:45:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:04:45:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:04:45:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:04:45:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:04:45:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:04:45:   requireStack: [
+2025-09-30T15:04:45:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:04:45:   ]
+2025-09-30T15:04:45: }
+2025-09-30T15:04:50: Error: Cannot find module 'express'
+2025-09-30T15:04:50: Require stack:
+2025-09-30T15:04:50: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:04:50:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:04:50:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:04:50:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:04:50:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:04:50:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:04:50:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:04:50:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:04:50:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:04:50:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:04:50:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:04:50:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:04:50:   requireStack: [
+2025-09-30T15:04:50:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:04:50:   ]
+2025-09-30T15:04:50: }
+2025-09-30T15:04:54: Error: Cannot find module 'express'
+2025-09-30T15:04:54: Require stack:
+2025-09-30T15:04:54: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:04:54:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:04:54:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:04:54:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:04:54:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:04:54:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:04:54:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:04:54:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:04:54:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:04:54:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:04:54:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:04:54:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:04:54:   requireStack: [
+2025-09-30T15:04:54:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:04:54:   ]
+2025-09-30T15:04:54: }
+2025-09-30T15:04:58: Error: Cannot find module 'express'
+2025-09-30T15:04:58: Require stack:
+2025-09-30T15:04:58: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:04:58:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:04:58:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:04:58:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:04:58:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:04:58:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:04:58:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:04:58:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:04:58:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:04:58:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:04:58:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:04:58:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:04:58:   requireStack: [
+2025-09-30T15:04:58:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:04:58:   ]
+2025-09-30T15:04:58: }
+2025-09-30T15:05:02: Error: Cannot find module 'express'
+2025-09-30T15:05:02: Require stack:
+2025-09-30T15:05:02: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:05:02:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:05:02:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:05:02:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:05:02:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:05:02:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:05:02:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:05:02:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:05:02:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:05:02:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:05:02:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:05:02:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:05:02:   requireStack: [
+2025-09-30T15:05:02:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:05:02:   ]
+2025-09-30T15:05:02: }
+2025-09-30T15:05:07: Error: Cannot find module 'express'
+2025-09-30T15:05:07: Require stack:
+2025-09-30T15:05:07: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:05:07:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:05:07:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:05:07:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:05:07:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:05:07:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:05:07:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:05:07:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:05:07:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:05:07:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:05:07:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:05:07:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:05:07:   requireStack: [
+2025-09-30T15:05:07:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:05:07:   ]
+2025-09-30T15:05:07: }
+2025-09-30T15:05:11: Error: Cannot find module 'express'
+2025-09-30T15:05:11: Require stack:
+2025-09-30T15:05:11: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:05:11:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:05:11:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:05:11:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:05:11:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:05:11:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:05:11:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:05:11:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:05:11:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:05:11:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:05:11:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:05:11:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:05:11:   requireStack: [
+2025-09-30T15:05:11:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:05:11:   ]
+2025-09-30T15:05:11: }
+2025-09-30T15:05:16: Error: Cannot find module 'express'
+2025-09-30T15:05:16: Require stack:
+2025-09-30T15:05:16: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:05:16:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:05:16:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:05:16:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:05:16:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:05:16:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:05:16:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:05:16:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:05:16:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:05:16:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:05:16:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:05:16:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:05:16:   requireStack: [
+2025-09-30T15:05:16:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:05:16:   ]
+2025-09-30T15:05:16: }
+2025-09-30T15:05:20: Error: Cannot find module 'express'
+2025-09-30T15:05:20: Require stack:
+2025-09-30T15:05:20: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:05:20:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:05:20:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:05:20:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:05:20:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:05:20:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:05:20:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:05:20:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:05:20:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:05:20:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:05:20:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:05:20:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:05:20:   requireStack: [
+2025-09-30T15:05:20:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:05:20:   ]
+2025-09-30T15:05:20: }
+2025-09-30T15:05:25: Error: Cannot find module 'express'
+2025-09-30T15:05:25: Require stack:
+2025-09-30T15:05:25: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:05:25:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:05:25:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:05:25:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:05:25:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:05:25:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:05:25:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:05:25:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:05:25:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:05:25:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:05:25:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:05:25:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:05:25:   requireStack: [
+2025-09-30T15:05:25:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:05:25:   ]
+2025-09-30T15:05:25: }
+2025-09-30T15:05:29: Error: Cannot find module 'express'
+2025-09-30T15:05:29: Require stack:
+2025-09-30T15:05:29: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:05:29:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:05:29:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:05:29:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:05:29:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:05:29:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:05:29:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:05:29:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:05:29:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:05:29:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:05:29:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:05:29:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:05:29:   requireStack: [
+2025-09-30T15:05:29:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:05:29:   ]
+2025-09-30T15:05:29: }
+2025-09-30T15:05:33: Error: Cannot find module 'express'
+2025-09-30T15:05:33: Require stack:
+2025-09-30T15:05:33: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:05:33:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:05:33:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:05:33:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:05:33:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:05:33:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:05:33:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:05:33:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:05:33:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:05:33:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:05:33:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:05:33:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:05:33:   requireStack: [
+2025-09-30T15:05:33:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:05:33:   ]
+2025-09-30T15:05:33: }
+2025-09-30T15:05:37: Error: Cannot find module 'express'
+2025-09-30T15:05:37: Require stack:
+2025-09-30T15:05:37: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:05:37:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:05:37:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:05:37:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:05:37:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:05:37:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:05:37:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:05:37:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:05:37:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:05:37:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:05:37:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:05:37:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:05:37:   requireStack: [
+2025-09-30T15:05:37:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:05:37:   ]
+2025-09-30T15:05:37: }
+2025-09-30T15:05:41: Error: Cannot find module 'express'
+2025-09-30T15:05:41: Require stack:
+2025-09-30T15:05:41: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:05:41:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:05:41:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:05:41:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:05:41:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:05:41:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:05:41:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:05:41:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:05:41:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:05:41:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:05:41:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:05:41:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:05:41:   requireStack: [
+2025-09-30T15:05:41:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:05:41:   ]
+2025-09-30T15:05:41: }
+2025-09-30T15:05:46: Error: Cannot find module 'express'
+2025-09-30T15:05:46: Require stack:
+2025-09-30T15:05:46: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:05:46:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:05:46:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:05:46:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:05:46:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:05:46:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:05:46:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:05:46:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:05:46:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:05:46:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:05:46:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:05:46:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:05:46:   requireStack: [
+2025-09-30T15:05:46:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:05:46:   ]
+2025-09-30T15:05:46: }
+2025-09-30T15:05:50: Error: Cannot find module 'express'
+2025-09-30T15:05:50: Require stack:
+2025-09-30T15:05:50: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:05:50:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:05:50:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:05:50:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:05:50:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:05:50:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:05:50:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:05:50:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:05:50:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:05:50:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:05:50:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:05:50:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:05:50:   requireStack: [
+2025-09-30T15:05:50:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:05:50:   ]
+2025-09-30T15:05:50: }
+2025-09-30T15:05:54: Error: Cannot find module 'express'
+2025-09-30T15:05:54: Require stack:
+2025-09-30T15:05:54: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:05:54:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:05:54:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:05:54:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:05:54:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:05:54:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:05:54:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:05:54:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:05:54:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:05:54:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:05:54:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:05:54:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:05:54:   requireStack: [
+2025-09-30T15:05:54:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:05:54:   ]
+2025-09-30T15:05:54: }
+2025-09-30T15:05:58: Error: Cannot find module 'express'
+2025-09-30T15:05:58: Require stack:
+2025-09-30T15:05:58: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:05:58:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:05:58:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:05:58:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:05:58:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:05:58:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:05:58:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:05:58:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:05:58:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:05:58:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:05:58:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:05:58:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:05:58:   requireStack: [
+2025-09-30T15:05:58:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:05:58:   ]
+2025-09-30T15:05:58: }
+2025-09-30T15:06:02: Error: Cannot find module 'express'
+2025-09-30T15:06:02: Require stack:
+2025-09-30T15:06:02: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:06:02:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:06:02:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:06:02:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:06:02:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:06:02:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:06:02:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:06:02:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:06:02:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:06:02:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:06:02:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:06:02:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:06:02:   requireStack: [
+2025-09-30T15:06:02:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:06:02:   ]
+2025-09-30T15:06:02: }
+2025-09-30T15:06:06: Error: Cannot find module 'express'
+2025-09-30T15:06:06: Require stack:
+2025-09-30T15:06:06: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:06:06:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:06:06:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:06:06:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:06:06:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:06:06:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:06:06:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:06:06:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:06:06:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:06:06:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:06:06:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:06:06:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:06:06:   requireStack: [
+2025-09-30T15:06:06:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:06:06:   ]
+2025-09-30T15:06:06: }
+2025-09-30T15:06:11: Error: Cannot find module 'express'
+2025-09-30T15:06:11: Require stack:
+2025-09-30T15:06:11: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:06:11:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:06:11:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:06:11:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:06:11:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:06:11:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:06:11:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:06:11:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:06:11:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:06:11:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:06:11:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:06:11:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:06:11:   requireStack: [
+2025-09-30T15:06:11:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:06:11:   ]
+2025-09-30T15:06:11: }
+2025-09-30T15:06:15: Error: Cannot find module 'express'
+2025-09-30T15:06:15: Require stack:
+2025-09-30T15:06:15: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:06:15:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:06:15:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:06:15:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:06:15:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:06:15:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:06:15:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:06:15:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:06:15:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:06:15:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:06:15:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:06:15:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:06:15:   requireStack: [
+2025-09-30T15:06:15:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:06:15:   ]
+2025-09-30T15:06:15: }
+2025-09-30T15:06:19: Error: Cannot find module 'express'
+2025-09-30T15:06:19: Require stack:
+2025-09-30T15:06:19: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:06:19:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:06:19:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:06:19:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:06:19:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:06:19:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:06:19:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:06:19:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:06:19:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:06:19:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:06:19:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:06:19:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:06:19:   requireStack: [
+2025-09-30T15:06:19:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:06:19:   ]
+2025-09-30T15:06:19: }
+2025-09-30T15:06:23: Error: Cannot find module 'express'
+2025-09-30T15:06:23: Require stack:
+2025-09-30T15:06:23: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:06:23:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:06:23:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:06:23:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:06:23:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:06:23:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:06:23:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:06:23:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:06:23:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:06:23:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:06:23:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:06:23:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:06:23:   requireStack: [
+2025-09-30T15:06:23:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:06:23:   ]
+2025-09-30T15:06:23: }
+2025-09-30T15:06:27: Error: Cannot find module 'express'
+2025-09-30T15:06:27: Require stack:
+2025-09-30T15:06:27: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:06:27:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:06:27:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:06:27:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:06:27:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:06:27:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:06:27:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:06:27:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:06:27:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:06:27:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:06:27:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:06:27:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:06:27:   requireStack: [
+2025-09-30T15:06:27:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:06:27:   ]
+2025-09-30T15:06:27: }
+2025-09-30T15:06:32: Error: Cannot find module 'express'
+2025-09-30T15:06:32: Require stack:
+2025-09-30T15:06:32: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:06:32:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:06:32:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:06:32:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:06:32:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:06:32:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:06:32:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:06:32:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:06:32:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:06:32:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:06:32:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:06:32:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:06:32:   requireStack: [
+2025-09-30T15:06:32:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:06:32:   ]
+2025-09-30T15:06:32: }
+2025-09-30T15:06:36: Error: Cannot find module 'express'
+2025-09-30T15:06:36: Require stack:
+2025-09-30T15:06:36: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:06:36:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:06:36:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:06:36:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:06:36:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:06:36:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:06:36:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:06:36:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:06:36:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:06:36:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:06:36:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:06:36:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:06:36:   requireStack: [
+2025-09-30T15:06:36:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:06:36:   ]
+2025-09-30T15:06:36: }
+2025-09-30T15:06:40: Error: Cannot find module 'express'
+2025-09-30T15:06:40: Require stack:
+2025-09-30T15:06:40: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:06:40:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:06:40:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:06:40:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:06:40:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:06:40:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:06:40:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:06:40:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:06:40:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:06:40:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:06:40:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:06:40:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:06:40:   requireStack: [
+2025-09-30T15:06:40:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:06:40:   ]
+2025-09-30T15:06:40: }
+2025-09-30T15:06:44: Error: Cannot find module 'express'
+2025-09-30T15:06:44: Require stack:
+2025-09-30T15:06:44: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:06:44:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:06:44:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:06:44:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:06:44:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:06:44:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:06:44:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:06:44:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:06:44:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:06:44:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:06:44:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:06:44:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:06:44:   requireStack: [
+2025-09-30T15:06:44:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:06:44:   ]
+2025-09-30T15:06:44: }
+2025-09-30T15:06:48: Error: Cannot find module 'express'
+2025-09-30T15:06:48: Require stack:
+2025-09-30T15:06:48: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:06:48:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:06:48:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:06:48:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:06:48:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:06:48:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:06:48:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:06:48:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:06:48:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:06:48:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:06:48:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:06:48:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:06:48:   requireStack: [
+2025-09-30T15:06:48:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:06:48:   ]
+2025-09-30T15:06:48: }
+2025-09-30T15:06:53: Error: Cannot find module 'express'
+2025-09-30T15:06:53: Require stack:
+2025-09-30T15:06:53: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:06:53:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:06:53:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:06:53:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:06:53:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:06:53:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:06:53:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:06:53:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:06:53:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:06:53:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:06:53:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:06:53:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:06:53:   requireStack: [
+2025-09-30T15:06:53:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:06:53:   ]
+2025-09-30T15:06:53: }
+2025-09-30T15:06:57: Error: Cannot find module 'express'
+2025-09-30T15:06:57: Require stack:
+2025-09-30T15:06:57: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:06:57:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:06:57:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:06:57:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:06:57:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:06:57:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:06:57:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:06:57:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:06:57:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:06:57:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:06:57:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:06:57:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:06:57:   requireStack: [
+2025-09-30T15:06:57:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:06:57:   ]
+2025-09-30T15:06:57: }
+2025-09-30T15:07:01: Error: Cannot find module 'express'
+2025-09-30T15:07:01: Require stack:
+2025-09-30T15:07:01: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:07:01:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:07:01:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:07:01:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:07:01:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:07:01:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:07:01:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:07:01:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:07:01:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:07:01:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:07:01:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:07:01:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:07:01:   requireStack: [
+2025-09-30T15:07:01:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:07:01:   ]
+2025-09-30T15:07:01: }
+2025-09-30T15:07:05: Error: Cannot find module 'express'
+2025-09-30T15:07:05: Require stack:
+2025-09-30T15:07:05: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:07:05:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:07:05:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:07:05:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:07:05:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:07:05:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:07:05:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:07:05:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:07:05:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:07:05:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:07:05:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:07:05:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:07:05:   requireStack: [
+2025-09-30T15:07:05:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:07:05:   ]
+2025-09-30T15:07:05: }
+2025-09-30T15:07:09: Error: Cannot find module 'express'
+2025-09-30T15:07:09: Require stack:
+2025-09-30T15:07:09: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:07:09:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:07:09:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:07:09:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:07:09:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:07:09:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:07:09:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:07:09:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:07:09:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:07:09:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:07:09:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:07:09:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:07:09:   requireStack: [
+2025-09-30T15:07:09:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:07:09:   ]
+2025-09-30T15:07:09: }
+2025-09-30T15:07:13: Error: Cannot find module 'express'
+2025-09-30T15:07:13: Require stack:
+2025-09-30T15:07:13: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:07:13:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:07:13:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:07:13:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:07:13:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:07:13:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:07:13:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:07:13:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:07:13:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:07:13:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:07:13:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:07:13:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:07:13:   requireStack: [
+2025-09-30T15:07:13:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:07:13:   ]
+2025-09-30T15:07:13: }
+2025-09-30T15:07:18: Error: Cannot find module 'express'
+2025-09-30T15:07:18: Require stack:
+2025-09-30T15:07:18: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:07:18:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:07:18:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:07:18:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:07:18:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:07:18:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:07:18:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:07:18:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:07:18:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:07:18:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:07:18:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:07:18:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:07:18:   requireStack: [
+2025-09-30T15:07:18:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:07:18:   ]
+2025-09-30T15:07:18: }
+2025-09-30T15:07:22: Error: Cannot find module 'express'
+2025-09-30T15:07:22: Require stack:
+2025-09-30T15:07:22: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:07:22:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:07:22:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:07:22:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:07:22:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:07:22:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:07:22:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:07:22:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:07:22:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:07:22:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:07:22:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:07:22:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:07:22:   requireStack: [
+2025-09-30T15:07:22:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:07:22:   ]
+2025-09-30T15:07:22: }
+2025-09-30T15:07:26: Error: Cannot find module 'express'
+2025-09-30T15:07:26: Require stack:
+2025-09-30T15:07:26: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:07:26:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:07:26:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:07:26:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:07:26:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:07:26:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:07:26:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:07:26:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:07:26:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:07:26:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:07:26:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:07:26:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:07:26:   requireStack: [
+2025-09-30T15:07:26:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:07:26:   ]
+2025-09-30T15:07:26: }
+2025-09-30T15:07:30: Error: Cannot find module 'express'
+2025-09-30T15:07:30: Require stack:
+2025-09-30T15:07:30: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:07:30:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:07:30:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:07:30:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:07:30:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:07:30:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:07:30:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:07:30:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:07:30:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:07:30:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:07:30:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:07:30:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:07:30:   requireStack: [
+2025-09-30T15:07:30:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:07:30:   ]
+2025-09-30T15:07:30: }
+2025-09-30T15:07:34: Error: Cannot find module 'express'
+2025-09-30T15:07:34: Require stack:
+2025-09-30T15:07:34: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:07:34:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:07:34:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:07:34:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:07:34:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:07:34:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:07:34:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:07:34:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:07:34:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:07:34:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:07:34:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:07:34:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:07:34:   requireStack: [
+2025-09-30T15:07:34:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:07:34:   ]
+2025-09-30T15:07:34: }
+2025-09-30T15:07:39: Error: Cannot find module 'express'
+2025-09-30T15:07:39: Require stack:
+2025-09-30T15:07:39: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:07:39:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:07:39:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:07:39:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:07:39:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:07:39:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:07:39:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:07:39:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:07:39:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:07:39:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:07:39:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:07:39:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:07:39:   requireStack: [
+2025-09-30T15:07:39:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:07:39:   ]
+2025-09-30T15:07:39: }
+2025-09-30T15:07:43: Error: Cannot find module 'express'
+2025-09-30T15:07:43: Require stack:
+2025-09-30T15:07:43: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:07:43:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:07:43:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:07:43:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:07:43:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:07:43:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:07:43:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:07:43:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:07:43:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:07:43:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:07:43:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:07:43:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:07:43:   requireStack: [
+2025-09-30T15:07:43:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:07:43:   ]
+2025-09-30T15:07:43: }
+2025-09-30T15:07:47: Error: Cannot find module 'express'
+2025-09-30T15:07:47: Require stack:
+2025-09-30T15:07:47: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:07:47:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:07:47:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:07:47:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:07:47:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:07:47:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:07:47:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:07:47:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:07:47:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:07:47:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:07:47:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:07:47:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:07:47:   requireStack: [
+2025-09-30T15:07:47:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:07:47:   ]
+2025-09-30T15:07:47: }
+2025-09-30T15:07:51: Error: Cannot find module 'express'
+2025-09-30T15:07:51: Require stack:
+2025-09-30T15:07:51: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:07:51:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:07:51:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:07:51:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:07:51:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:07:51:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:07:51:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:07:51:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:07:51:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:07:51:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:07:51:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:07:51:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:07:51:   requireStack: [
+2025-09-30T15:07:51:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:07:51:   ]
+2025-09-30T15:07:51: }
+2025-09-30T15:07:55: Error: Cannot find module 'express'
+2025-09-30T15:07:55: Require stack:
+2025-09-30T15:07:55: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:07:55:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:07:55:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:07:55:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:07:55:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js:2:17)
+2025-09-30T15:07:55:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:07:55:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:07:55:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:07:55:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:07:55:     at Object.<anonymous> (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\lib\ProcessContainerFork.js:33:23)
+2025-09-30T15:07:55:     at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+2025-09-30T15:07:55:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:07:55:   requireStack: [
+2025-09-30T15:07:55:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:07:55:   ]
+2025-09-30T15:07:55: }
+2025-09-30T15:08:00: Error: Cannot find module './lib/toDate'
+2025-09-30T15:08:00: Require stack:
+2025-09-30T15:08:00: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\node_modules\validator\index.js
+2025-09-30T15:08:00: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\node_modules\z-schema\src\FormatValidators.js
+2025-09-30T15:08:00: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\node_modules\z-schema\src\ZSchema.js
+2025-09-30T15:08:00: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\node_modules\@apidevtools\swagger-parser\lib\validators\schema.js
+2025-09-30T15:08:00: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\node_modules\@apidevtools\swagger-parser\lib\index.js
+2025-09-30T15:08:00: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\node_modules\swagger-parser\index.js
+2025-09-30T15:08:00: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\node_modules\swagger-jsdoc\src\specification.js
+2025-09-30T15:08:00: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\node_modules\swagger-jsdoc\src\lib.js
+2025-09-30T15:08:00: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\node_modules\swagger-jsdoc\index.js
+2025-09-30T15:08:00: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:08:00:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:08:00:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:08:00:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:08:00:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\node_modules\validator\index.js:8:38)
+2025-09-30T15:08:00:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:08:00:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:08:00:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:08:00:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:08:00:     at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+2025-09-30T15:08:00:     at wrapModuleLoad (node:internal/modules/cjs/loader:235:24) {
+2025-09-30T15:08:00:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:08:00:   requireStack: [
+2025-09-30T15:08:00:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\node_modules\\validator\\index.js',
+2025-09-30T15:08:00:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\node_modules\\z-schema\\src\\FormatValidators.js',
+2025-09-30T15:08:00:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\node_modules\\z-schema\\src\\ZSchema.js',
+2025-09-30T15:08:00:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\node_modules\\@apidevtools\\swagger-parser\\lib\\validators\\schema.js',
+2025-09-30T15:08:00:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\node_modules\\@apidevtools\\swagger-parser\\lib\\index.js',
+2025-09-30T15:08:00:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\node_modules\\swagger-parser\\index.js',
+2025-09-30T15:08:00:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\node_modules\\swagger-jsdoc\\src\\specification.js',
+2025-09-30T15:08:00:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\node_modules\\swagger-jsdoc\\src\\lib.js',
+2025-09-30T15:08:00:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\node_modules\\swagger-jsdoc\\index.js',
+2025-09-30T15:08:00:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:08:00:   ]
+2025-09-30T15:08:00: }
+2025-09-30T15:08:06: Error: Cannot find module '.prisma/client/default'
+2025-09-30T15:08:06: Require stack:
+2025-09-30T15:08:06: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\node_modules\@prisma\client\default.js
+2025-09-30T15:08:06: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\controllers\adCampaignController.js
+2025-09-30T15:08:06: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\routes\adCampaignRoutes.js
+2025-09-30T15:08:06: - c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\server.js
+2025-09-30T15:08:06:     at Function._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+2025-09-30T15:08:06:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:81:25)
+2025-09-30T15:08:06:     at require (node:internal/modules/helpers:135:16)
+2025-09-30T15:08:06:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\node_modules\@prisma\client\default.js:2:6)
+2025-09-30T15:08:06:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:08:06:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:08:06:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:08:06:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:08:06:     at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+2025-09-30T15:08:06:     at wrapModuleLoad (node:internal/modules/cjs/loader:235:24) {
+2025-09-30T15:08:06:   code: 'MODULE_NOT_FOUND',
+2025-09-30T15:08:06:   requireStack: [
+2025-09-30T15:08:06:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\node_modules\\@prisma\\client\\default.js',
+2025-09-30T15:08:06:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\controllers\\adCampaignController.js',
+2025-09-30T15:08:06:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\routes\\adCampaignRoutes.js',
+2025-09-30T15:08:06:     'c:\\Users\\Hp\\Desktop\\hij_5 (1)\\hij_5\\training\\backend\\server.js'
+2025-09-30T15:08:06:   ]
+2025-09-30T15:08:06: }
+2025-09-30T15:08:12: Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.
+2025-09-30T15:08:12:     at new PrismaClient (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\node_modules\.prisma\client\default.js:43:11)
+2025-09-30T15:08:12:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\services\adService.js:2:16)
+2025-09-30T15:08:12:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:08:12:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:08:12:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:08:12:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:08:12:     at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+2025-09-30T15:08:12:     at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+2025-09-30T15:08:12:     at Module.<anonymous> (node:internal/modules/cjs/loader:1445:12)
+2025-09-30T15:08:12:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+2025-09-30T15:08:17: Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.
+2025-09-30T15:08:17:     at new PrismaClient (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\node_modules\.prisma\client\default.js:43:11)
+2025-09-30T15:08:17:     at Object.<anonymous> (c:\Users\Hp\Desktop\hij_5 (1)\hij_5\training\backend\services\adService.js:2:16)
+2025-09-30T15:08:17:     at Module._compile (node:internal/modules/cjs/loader:1688:14)
+2025-09-30T15:08:17:     at Object..js (node:internal/modules/cjs/loader:1820:10)
+2025-09-30T15:08:17:     at Module.load (node:internal/modules/cjs/loader:1423:32)
+2025-09-30T15:08:17:     at Function._load (node:internal/modules/cjs/loader:1246:12)
+2025-09-30T15:08:17:     at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+2025-09-30T15:08:17:     at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+2025-09-30T15:08:17:     at Module.<anonymous> (node:internal/modules/cjs/loader:1445:12)
+2025-09-30T15:08:17:     at Hook._require.Module.require (C:\Users\Hp\AppData\Roaming\npm\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)

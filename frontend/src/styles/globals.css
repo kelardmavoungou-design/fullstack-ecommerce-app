@@ -1,0 +1,431 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 14px;
+  --background: #ffffff;
+  --foreground: #003333;
+  --card: #ffffff;
+  --card-foreground: #003333;
+  --popover: oklch(1 0 0);
+  --popover-foreground: #000000;
+  --primary: #003333;
+  --primary-foreground: oklch(1 0 0);
+  --secondary: #f8fafa;
+  --secondary-foreground: #003333;
+  --muted: #f1f5f5;
+  --muted-foreground: #666f6f;
+  --accent: #FF6600;
+  --accent-foreground: #ffffff;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: rgba(0, 51, 51, 0.1);
+  --input: transparent;
+  --input-background: #f8fafa;
+  --switch-background: #cbced4;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #FF6600;
+  --chart-1: #FF6600;
+  --chart-2: #003333;
+  --chart-3: #66b3b3;
+  --chart-4: #ffaa66;
+  --chart-5: #004d4d;
+  --radius: 0.625rem;
+  --sidebar: #f8fafa;
+  --sidebar-foreground: #003333;
+  --sidebar-primary: #003333;
+  --sidebar-primary-foreground: #f8fafa;
+  --sidebar-accent: #f1f5f5;
+  --sidebar-accent-foreground: #003333;
+  --sidebar-border: rgba(0, 51, 51, 0.1);
+  --sidebar-ring: #FF6600;
+  
+  /* SOMBA Brand Colors */
+  --somba-primary: #003333;
+  --somba-accent: #FF6600;
+  --somba-light: #f8fafa;
+  --somba-gray: #f1f5f5;
+  --somba-blue: #2d88ff;
+  --somba-text-light: #666f6f;
+}
+
+.dark {
+  --background: #001a1a;
+  --foreground: #f8fafa;
+  --card: #001a1a;
+  --card-foreground: #f8fafa;
+  --popover: #001a1a;
+  --popover-foreground: #001a1a;
+  --primary: #f8fafa;
+  --primary-foreground: #003333;
+  --secondary: #003333;
+  --secondary-foreground: #f8fafa;
+  --muted: #003333;
+  --muted-foreground: #99cccc;
+  --accent: #FF6600;
+  --accent-foreground: #ffffff;
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: rgba(248, 250, 250, 0.1);
+  --input: #003333;
+  --ring: #FF6600;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: #FF6600;
+  --chart-2: #66b3b3;
+  --chart-3: #99cccc;
+  --chart-4: #ffaa66;
+  --chart-5: #004d4d;
+  --sidebar: #003333;
+  --sidebar-foreground: #f8fafa;
+  --sidebar-primary: #FF6600;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #004d4d;
+  --sidebar-accent-foreground: #f8fafa;
+  --sidebar-border: rgba(248, 250, 250, 0.1);
+  --sidebar-ring: #FF6600;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  
+  /* SOMBA Brand Colors */
+  --color-somba-primary: var(--somba-primary);
+  --color-somba-accent: var(--somba-accent);
+  --color-somba-light: var(--somba-light);
+  --color-somba-gray: var(--somba-gray);
+  --color-somba-text-light: var(--somba-text-light);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
+
+/* Utilités SOMBA personnalisées */
+@layer utilities {
+  .text-somba-primary {
+    color: var(--color-somba-primary);
+  }
+  
+  .text-somba-accent {
+    color: var(--color-somba-accent);
+  }
+  
+  .bg-somba-primary {
+    background-color: var(--color-somba-primary);
+  }
+  
+  .bg-somba-accent {
+    background-color: var(--color-somba-accent);
+  }
+  
+  .bg-somba-light {
+    background-color: var(--color-somba-light);
+  }
+  
+  .bg-somba-gray {
+    background-color: var(--color-somba-gray);
+  }
+  
+  .border-somba-primary {
+    border-color: var(--color-somba-primary);
+  }
+  
+  .border-somba-accent {
+    border-color: var(--color-somba-accent);
+  }
+  
+  .hover\:bg-somba-accent:hover {
+    background-color: var(--color-somba-accent);
+  }
+  
+  .hover\:bg-somba-primary:hover {
+    background-color: var(--color-somba-primary);
+  }
+}
+
+/* Styles personnalisés pour les toasts Sonner */
+[data-sonner-toast][data-styled='true'] [data-description] {
+  color: inherit !important; /* 100% de luminosité - même couleur que le titre */
+  font-weight: 500 !important; /* Même épaisseur que le titre */
+  line-height: 1.5 !important; /* Même espacement que le titre */
+}
+
+[data-sonner-toaster][data-sonner-theme='dark'] [data-description] {
+  color: inherit !important; /* 100% de luminosité pour le mode sombre aussi */
+}
+
+/* Animations personnalisées pour les notifications */
+@keyframes slideInFromRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideOutToRight {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+.notification-enter {
+  animation: slideInFromRight 0.3s ease-out;
+}
+
+.notification-exit {
+  animation: slideOutToRight 0.3s ease-in;
+}
+
+/* Styles personnalisés pour la barre de défilement du dialog de notifications */
+.notification-list-container {
+  scrollbar-width: thin;
+  scrollbar-color: var(--somba-accent) var(--somba-gray);
+  overflow-y: auto;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.notification-list-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.notification-list-container::-webkit-scrollbar-track {
+  background: var(--somba-gray);
+  border-radius: 4px;
+  margin: 4px 0;
+}
+
+.notification-list-container::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--somba-accent) 0%, #e55a00 100%);
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.notification-list-container::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #e55a00 0%, #cc4d00 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.notification-list-container::-webkit-scrollbar-thumb:active {
+  background: linear-gradient(180deg, #cc4d00 0%, #b34400 100%);
+}
+
+/* Animation de la barre de défilement */
+.notification-list-container::-webkit-scrollbar-thumb {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Indicateur de défilement personnalisé */
+.notification-scroll-indicator {
+  position: absolute;
+  right: 2px;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: linear-gradient(180deg, 
+    transparent 0%, 
+    var(--somba-accent) 20%, 
+    var(--somba-accent) 80%, 
+    transparent 100%
+  );
+  border-radius: 2px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.notification-list-container:hover .notification-scroll-indicator {
+  opacity: 0.3;
+}
+
+/* Effet de glow sur la barre de défilement */
+.notification-list-container::-webkit-scrollbar-thumb {
+  position: relative;
+}
+
+.notification-list-container::-webkit-scrollbar-thumb::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(180deg, var(--somba-accent), #e55a00);
+  border-radius: 6px;
+  opacity: 0;
+  filter: blur(4px);
+  transition: opacity 0.3s ease;
+}
+
+.notification-list-container::-webkit-scrollbar-thumb:hover::before {
+  opacity: 0.3;
+}
+
+/* Styles pour les boutons de navigation flottants */
+.notification-scroll-buttons {
+  animation: fadeInScale 0.3s ease-out;
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: translateY(-50%) scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(-50%) scale(1);
+  }
+}
+
+/* Indicateur de position de défilement */
+.notification-scroll-position {
+  transition: height 0.1s ease-out;
+}
+
+/* Effet de pulsation pour attirer l'attention */
+.notification-scroll-indicator {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+/* Amélioration de la barre de défilement avec des effets visuels */
+.notification-list-container::-webkit-scrollbar-thumb {
+  position: relative;
+  overflow: hidden;
+}
+
+.notification-list-container::-webkit-scrollbar-thumb::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, 
+    rgba(255, 255, 255, 0.2) 0%, 
+    transparent 50%, 
+    rgba(0, 0, 0, 0.1) 100%
+  );
+  border-radius: 4px;
+}
