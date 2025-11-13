@@ -1,85 +1,85 @@
-# SOMBAGO - Marketplace E-commerce
+# Fullstack Ecommerce App
 
-Une plateforme e-commerce complète avec système de livraison intégré, dashboard d'administration avancé, et notifications temps réel.
+A comprehensive e-commerce marketplace with integrated delivery system, advanced admin dashboard, and real-time notifications.
 
-## 🚀 Fonctionnalités
+## 🚀 Features
 
-### 👥 Utilisateurs
-- **Acheteurs** : Navigation, achats, suivi de commandes
-- **Vendeurs** : Gestion de boutiques, produits, commandes
-- **Livreurs** : Collecte et livraison avec suivi GPS
-- **Administrateurs** : Gestion complète de la plateforme
+### 👥 Users
+- **Buyers**: Browse, purchase, and track orders
+- **Sellers**: Manage shops, products, and orders
+- **Delivery Personnel**: Pickup and delivery with GPS tracking
+- **Administrators**: Complete platform management
 
-### 📦 Gestion des Livraisons
-- **Assignation automatique** des livreurs aux commandes
-- **Collecte multi-produits** avec progression temps réel
-- **Suivi GPS** en temps réel
-- **Validation QR code** à la livraison
-- **Dashboard admin** pour gestion des missions
+### 📦 Delivery Management
+- **Automatic assignment** of delivery personnel to orders
+- **Multi-product collection** with real-time progress
+- **Real-time GPS tracking**
+- **QR code validation** at delivery
+- **Admin dashboard** for mission management
 
-### 🔔 Notifications Temps Réel
-- **WebSocket** pour communications instantanées
-- **Notifications admin** quand livreurs collectent des produits
-- **Alertes** pour changements de statut de livraison
-- **Mises à jour live** du dashboard
+### 🔔 Real-time Notifications
+- **WebSocket** for instant communications
+- **Admin notifications** when delivery personnel collect products
+- **Alerts** for delivery status changes
+- **Live dashboard updates**
 
-### 💳 Paiements
-- **MTN Mobile Money** et **Airtel Money**
-- **Transferts directs** vendeur ↔ acheteur
-- **Retraits sécurisés** vers comptes bancaires
-- **Commission système** automatisé
+### 💳 Payments
+- **MTN Mobile Money** and **Airtel Money**
+- **Direct transfers** seller ↔ buyer
+- **Secure withdrawals** to bank accounts
+- **Automated system commissions**
 
-### 📊 Dashboard Admin
-- **Statistiques temps réel** de la plateforme
-- **Gestion des utilisateurs** et boutiques
-- **Validation des campagnes** publicitaires
-- **Résolution des litiges**
-- **Assignation des livraisons** aux livreurs
+### 📊 Admin Dashboard
+- **Real-time platform statistics**
+- **User and shop management**
+- **Advertising campaign validation**
+- **Dispute resolution**
+- **Delivery assignment** to delivery personnel
 
 ## 🛠️ Technologies
 
 ### Backend
-- **Node.js** avec Express.js
-- **Prisma ORM** avec MySQL
-- **Socket.io** pour WebSocket
-- **JWT** pour authentification
-- **Multer** pour upload de fichiers
+- **Node.js** with Express.js
+- **Prisma ORM** with MySQL
+- **Socket.io** for WebSocket
+- **JWT** for authentication
+- **Multer** for file uploads
 
 ### Frontend
-- **React** avec TypeScript
-- **Vite** pour le build
-- **Tailwind CSS** pour le styling
-- **React Router** pour la navigation
-- **Leaflet** pour les cartes
+- **React** with TypeScript
+- **Vite** for build
+- **Tailwind CSS** for styling
+- **React Router** for navigation
+- **Leaflet** for maps
 
-### Base de Données
-- **MySQL** avec Prisma
-- **Redis** pour le cache (optionnel)
+### Database
+- **MySQL** with Prisma
+- **Redis** for caching (optional)
 
-## 📁 Structure du Projet
+## 📁 Project Structure
 
 ```
-efg/
-├── backend/                 # API Node.js
-│   ├── controllers/         # Logique métier
-│   ├── routes/             # Routes API
-│   ├── services/           # Services métier
-│   ├── middleware/         # Middleware Express
-│   ├── prisma/             # Schéma base de données
-│   └── uploads/            # Fichiers uploadés
-├── frontend/               # Application React
+fullstack-ecommerce-app/
+├── backend/                 # Node.js API
+│   ├── controllers/         # Business logic
+│   ├── routes/             # API routes
+│   ├── services/           # Business services
+│   ├── middleware/         # Express middleware
+│   ├── prisma/             # Database schema
+│   └── uploads/            # Uploaded files
+├── frontend/               # React application
 │   ├── src/
-│   │   ├── components/     # Composants React
-│   │   ├── hooks/         # Hooks personnalisés
-│   │   ├── services/      # Services API
-│   │   └── utils/         # Utilitaires
-│   └── build/             # Build de production
-└── base de données/       # Scripts SQL
+│   │   ├── components/     # React components
+│   │   ├── hooks/         # Custom hooks
+│   │   ├── services/      # API services
+│   │   └── utils/         # Utilities
+│   └── build/             # Production build
+└── database/              # SQL scripts
 ```
 
 ## 🚀 Installation
 
-### Prérequis
+### Prerequisites
 - Node.js 18+
 - MySQL 8.0+
 - Git
@@ -89,7 +89,7 @@ efg/
 cd backend
 npm install
 cp .env.example .env
-# Configurer les variables d'environnement
+# Configure environment variables
 npm run prisma:generate
 npm run prisma:migrate
 npm start
@@ -100,13 +100,13 @@ npm start
 cd frontend
 npm install
 cp .env.example .env
-# Configurer les variables d'environnement
+# Configure environment variables
 npm run dev
 ```
 
 ## 🔧 Configuration
 
-### Variables d'Environnement Backend
+### Backend Environment Variables
 ```env
 DATABASE_URL="mysql://user:password@localhost:3306/sombago"
 JWT_SECRET="your-secret-key"
@@ -115,7 +115,7 @@ MTN_API_KEY="your-mtn-api-key"
 MTN_API_SECRET="your-mtn-api-secret"
 ```
 
-### Variables d'Environnement Frontend
+### Frontend Environment Variables
 ```env
 VITE_API_URL="http://localhost:4000"
 VITE_FRONTEND_URL="http://localhost:5173"
@@ -123,55 +123,55 @@ VITE_FRONTEND_URL="http://localhost:5173"
 
 ## 📊 API Endpoints
 
-### Authentification
-- `POST /api/auth/login` - Connexion
-- `POST /api/auth/register` - Inscription
-- `POST /api/auth/verify-otp` - Vérification OTP
+### Authentication
+- `POST /api/auth/login` - Login
+- `POST /api/auth/register` - Register
+- `POST /api/auth/verify-otp` - OTP verification
 
 ### Administration
-- `GET /api/admin/dashboard` - Statistiques dashboard
-- `GET /api/admin/deliveries` - Liste des livraisons
-- `PUT /api/admin/deliveries/:id/assign` - Assigner une livraison
-- `GET /api/admin/delivery-personnel` - Liste des livreurs
+- `GET /api/admin/dashboard` - Dashboard statistics
+- `GET /api/admin/deliveries` - Delivery list
+- `PUT /api/admin/deliveries/:id/assign` - Assign delivery
+- `GET /api/admin/delivery-personnel` - Delivery personnel list
 
-### Livraisons
-- `GET /api/delivery/assigned` - Livraisons assignées
-- `PUT /api/delivery/status` - Mettre à jour statut
+### Deliveries
+- `GET /api/delivery/assigned` - Assigned deliveries
+- `PUT /api/delivery/status` - Update status
 
-## 🎯 Utilisation
+## 🎯 Usage
 
-### Pour les Admins
-1. Se connecter avec un compte superadmin
-2. Accéder au dashboard admin
-3. Onglet "Livraisons" pour gérer les missions
-4. Recevoir des notifications temps réel des collectes
+### For Admins
+1. Login with superadmin account
+2. Access admin dashboard
+3. "Deliveries" tab to manage missions
+4. Receive real-time notifications of collections
 
-### Pour les Livreurs
-1. Se connecter avec un compte delivery
-2. Voir les livraisons assignées
-3. Collecter les produits dans l'ordre
-4. Scanner le QR code à la livraison
+### For Delivery Personnel
+1. Login with delivery account
+2. View assigned deliveries
+3. Collect products in order
+4. Scan QR code at delivery
 
-### Pour les Vendeurs
-1. Créer une boutique
-2. Ajouter des produits
-3. Gérer les commandes
-4. Recevoir les paiements automatiquement
+### For Sellers
+1. Create a shop
+2. Add products
+3. Manage orders
+4. Receive payments automatically
 
-## 🤝 Contribution
+## 🤝 Contributing
 
-1. Fork le projet
-2. Créer une branche feature (`git checkout -b feature/AmazingFeature`)
-3. Commit les changements (`git commit -m 'Add some AmazingFeature'`)
-4. Push vers la branche (`git push origin feature/AmazingFeature`)
-5. Ouvrir une Pull Request
+1. Fork the project
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
-## 📝 Licence
+## 📝 License
 
-Ce projet est sous licence MIT - voir le fichier [LICENSE](LICENSE) pour plus de détails.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 📧 Contact
 
 **Kelard Mavoungou** - kelardmavoungou@gmail.com
 
-Lien du projet: [https://github.com/kelardmavoungou/sombago](https://github.com/kelardmavoungou/sombago)
+Project Link: [https://github.com/kelardmavoungou-design/fullstack-ecommerce-app](https://github.com/kelardmavoungou-design/fullstack-ecommerce-app)
